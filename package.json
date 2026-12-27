@@ -10,14 +10,14 @@
     "test": "bun test src/conversation src/server/sentence-splitter.test.ts src/agent/message-builder.test.ts"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "^1.5.0"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "ollama": "^0.6.3",
-    "sarvamai": "^1.1.8",
-    "zod": "^4.5.4"
+    "ollama": "^0.6.4",
+    "sarvamai": "^1.1.25",
+    "zod": "^4.6.7"
   }
 }
